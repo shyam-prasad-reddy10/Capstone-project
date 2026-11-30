@@ -1,0 +1,29 @@
+{
+  "SchemaVersion": 2,
+  "X-ApiSentinel-Fixture": {
+    "simulated": true,
+    "note": "SIMULATED FIXTURE DATA for offline demonstration. Vulnerability IDs (CVE-0000-*), package versions and advisory URLs are synthetic and do not describe real vulnerabilities or a real image."
+  },
+  "CreatedAt": "2026-01-15T10:05:00Z",
+  "ArtifactName": "fixture/clean-demo:1.0-simulated",
+  "ArtifactType": "container_image",
+  "Metadata": {
+    "OS": {
+      "Family": "alpine",
+      "Name": "3.19.1"
+    }
+  },
+  "Results": [
+    {
+      "Target": "fixture/clean-demo:1.0-simulated (alpine 3.19.1)",
+      "Class": "os-pkgs",
+      "Type": "alpine"
+    },
+    {
+      "Target": "app/requirements.txt",
+      "Class": "lang-pkgs",
+      "Type": "pip",
+      "Vulnerabilities": null
+    }
+  ]
+}

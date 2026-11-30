@@ -1,0 +1,340 @@
+{
+  "SchemaVersion": 2,
+  "X-ApiSentinel-Fixture": {
+    "simulated": true,
+    "note": "SIMULATED FIXTURE DATA for offline demonstration. Vulnerability IDs (CVE-0000-*), package versions and advisory URLs are synthetic and do not describe real vulnerabilities or a real image."
+  },
+  "CreatedAt": "2026-01-15T10:00:00Z",
+  "ArtifactName": "fixture/demo-app:1.0-simulated",
+  "ArtifactType": "container_image",
+  "Metadata": {
+    "OS": {
+      "Family": "debian",
+      "Name": "12.5"
+    },
+    "RepoDigests": [
+      "fixture/demo-app@sha256:0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+    ]
+  },
+  "Results": [
+    {
+      "Target": "fixture/demo-app:1.0-simulated (debian 12.5)",
+      "Class": "os-pkgs",
+      "Type": "debian",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-0000-10001",
+          "PkgName": "libssl3",
+          "InstalledVersion": "3.0.11-1",
+          "Status": "fixed",
+          "DataSource": {
+            "ID": "debian",
+            "Name": "debian (simulated)",
+            "URL": "https://example.invalid/debian"
+          },
+          "Title": "Simulated title for CVE-0000-10001",
+          "Description": "Simulated: memory handling flaw in a TLS library.",
+          "PrimaryURL": "https://example.invalid/advisories/CVE-0000-10001",
+          "References": [
+            "https://example.invalid/advisories/CVE-0000-10001",
+            "https://example.invalid/advisories/CVE-0000-10001/ref2"
+          ],
+          "FixedVersion": "3.0.13-1",
+          "Severity": "CRITICAL",
+          "SeveritySource": "nvd",
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8
+            }
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-0000-10002",
+          "PkgName": "libssl3",
+          "InstalledVersion": "3.0.11-1",
+          "Status": "fixed",
+          "DataSource": {
+            "ID": "debian",
+            "Name": "debian (simulated)",
+            "URL": "https://example.invalid/debian"
+          },
+          "Title": "Simulated title for CVE-0000-10002",
+          "Description": "Simulated: certificate parsing issue.",
+          "PrimaryURL": "https://example.invalid/advisories/CVE-0000-10002",
+          "References": [
+            "https://example.invalid/advisories/CVE-0000-10002",
+            "https://example.invalid/advisories/CVE-0000-10002/ref2"
+          ],
+          "FixedVersion": "3.0.14-1",
+          "Severity": "HIGH",
+          "SeveritySource": "nvd",
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-0000-10003",
+          "PkgName": "zlib1g",
+          "InstalledVersion": "1:1.2.13-1",
+          "Status": "fixed",
+          "DataSource": {
+            "ID": "debian",
+            "Name": "debian (simulated)",
+            "URL": "https://example.invalid/debian"
+          },
+          "Title": "Simulated title for CVE-0000-10003",
+          "Description": "Simulated: compression library overflow.",
+          "PrimaryURL": "https://example.invalid/advisories/CVE-0000-10003",
+          "References": [
+            "https://example.invalid/advisories/CVE-0000-10003",
+            "https://example.invalid/advisories/CVE-0000-10003/ref2"
+          ],
+          "FixedVersion": "1:1.2.13-1+deb12u1",
+          "Severity": "MEDIUM",
+          "SeveritySource": "nvd",
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.5
+            }
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-0000-10004",
+          "PkgName": "libc6",
+          "InstalledVersion": "2.36-9",
+          "Status": "will_not_fix",
+          "DataSource": {
+            "ID": "debian",
+            "Name": "debian (simulated)",
+            "URL": "https://example.invalid/debian"
+          },
+          "Title": "Simulated title for CVE-0000-10004",
+          "Description": "Simulated: low-impact issue the vendor will not fix.",
+          "PrimaryURL": "https://example.invalid/advisories/CVE-0000-10004",
+          "References": [
+            "https://example.invalid/advisories/CVE-0000-10004",
+            "https://example.invalid/advisories/CVE-0000-10004/ref2"
+          ],
+          "Severity": "LOW",
+          "SeveritySource": "nvd",
+          "CVSS": {
+            "nvd": {
+              "V2Score": 3.3
+            }
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-0000-10005",
+          "PkgName": "libexpat1",
+          "InstalledVersion": "2.5.0-1",
+          "Status": "fixed",
+          "DataSource": {
+            "ID": "debian",
+            "Name": "debian (simulated)",
+            "URL": "https://example.invalid/debian"
+          },
+          "Title": "Simulated title for CVE-0000-10005",
+          "Description": "Simulated: XML parser issue with a fix.",
+          "PrimaryURL": "https://example.invalid/advisories/CVE-0000-10005",
+          "References": [
+            "https://example.invalid/advisories/CVE-0000-10005",
+            "https://example.invalid/advisories/CVE-0000-10005/ref2"
+          ],
+          "FixedVersion": "2.5.0-1+deb12u1",
+          "Severity": "HIGH",
+          "SeveritySource": "nvd"
+        },
+        {
+          "VulnerabilityID": "CVE-0000-10007",
+          "PkgName": "libexpat1",
+          "InstalledVersion": "2.5.0-1",
+          "Status": "affected",
+          "DataSource": {
+            "ID": "debian",
+            "Name": "debian (simulated)",
+            "URL": "https://example.invalid/debian"
+          },
+          "Title": "Simulated title for CVE-0000-10007",
+          "Description": "Simulated: XML parser issue with no fix yet.",
+          "PrimaryURL": "https://example.invalid/advisories/CVE-0000-10007",
+          "References": [
+            "https://example.invalid/advisories/CVE-0000-10007",
+            "https://example.invalid/advisories/CVE-0000-10007/ref2"
+          ],
+          "Severity": "MEDIUM",
+          "SeveritySource": "nvd",
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.9
+            }
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-0000-10006",
+          "PkgName": "tar",
+          "InstalledVersion": "1.34",
+          "Status": "affected",
+          "DataSource": {
+            "ID": "debian",
+            "Name": "debian (simulated)",
+            "URL": "https://example.invalid/debian"
+          },
+          "Title": "Simulated title for CVE-0000-10006",
+          "Description": "Simulated: finding with no severity in the report.",
+          "PrimaryURL": "https://example.invalid/advisories/CVE-0000-10006",
+          "References": [
+            "https://example.invalid/advisories/CVE-0000-10006",
+            "https://example.invalid/advisories/CVE-0000-10006/ref2"
+          ]
+        }
+      ]
+    },
+    {
+      "Target": "Python",
+      "Class": "lang-pkgs",
+      "Type": "python-pkg",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-0000-20001",
+          "PkgName": "requests",
+          "InstalledVersion": "2.19.0",
+          "Status": "fixed",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "ghsa (simulated)",
+            "URL": "https://example.invalid/ghsa"
+          },
+          "Title": "Simulated title for CVE-0000-20001",
+          "Description": "Simulated: HTTP client credential leak.",
+          "PrimaryURL": "https://example.invalid/advisories/CVE-0000-20001",
+          "References": [
+            "https://example.invalid/advisories/CVE-0000-20001",
+            "https://example.invalid/advisories/CVE-0000-20001/ref2"
+          ],
+          "FixedVersion": "2.20.0",
+          "Severity": "HIGH",
+          "SeveritySource": "nvd",
+          "CVSS": {
+            "nvd": {
+              "V3Score": 8.1
+            }
+          },
+          "PkgPath": "usr/lib/python3/dist-packages/requests-2.19.0.dist-info/METADATA"
+        },
+        {
+          "VulnerabilityID": "CVE-0000-20002",
+          "PkgName": "jinja2",
+          "InstalledVersion": "2.10",
+          "Status": "fixed",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "ghsa (simulated)",
+            "URL": "https://example.invalid/ghsa"
+          },
+          "Title": "Simulated title for CVE-0000-20002",
+          "Description": "Simulated: template sandbox issue.",
+          "PrimaryURL": "https://example.invalid/advisories/CVE-0000-20002",
+          "References": [
+            "https://example.invalid/advisories/CVE-0000-20002",
+            "https://example.invalid/advisories/CVE-0000-20002/ref2"
+          ],
+          "FixedVersion": "2.10.1",
+          "Severity": "MEDIUM",
+          "SeveritySource": "nvd",
+          "CVSS": {
+            "nvd": {
+              "V3Score": 5.0
+            }
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-0000-20003",
+          "PkgName": "jinja2",
+          "InstalledVersion": "2.10",
+          "Status": "fixed",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "ghsa (simulated)",
+            "URL": "https://example.invalid/ghsa"
+          },
+          "Title": "Simulated title for CVE-0000-20003",
+          "Description": "Simulated: template injection issue.",
+          "PrimaryURL": "https://example.invalid/advisories/CVE-0000-20003",
+          "References": [
+            "https://example.invalid/advisories/CVE-0000-20003",
+            "https://example.invalid/advisories/CVE-0000-20003/ref2"
+          ],
+          "FixedVersion": "2.11.3",
+          "Severity": "HIGH",
+          "SeveritySource": "nvd",
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.8
+            }
+          }
+        }
+      ]
+    },
+    {
+      "Target": "app/package-lock.json",
+      "Class": "lang-pkgs",
+      "Type": "npm",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-0000-30001",
+          "PkgName": "lodash",
+          "InstalledVersion": "4.17.15",
+          "Status": "fixed",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "ghsa (simulated)",
+            "URL": "https://example.invalid/ghsa"
+          },
+          "Title": "Simulated title for CVE-0000-30001",
+          "Description": "Simulated: prototype pollution.",
+          "PrimaryURL": "https://example.invalid/advisories/CVE-0000-30001",
+          "References": [
+            "https://example.invalid/advisories/CVE-0000-30001",
+            "https://example.invalid/advisories/CVE-0000-30001/ref2"
+          ],
+          "FixedVersion": "4.17.21",
+          "Severity": "CRITICAL",
+          "SeveritySource": "nvd",
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.1
+            }
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-0000-30002",
+          "PkgName": "minimist",
+          "InstalledVersion": "1.2.0",
+          "Status": "fixed",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "ghsa (simulated)",
+            "URL": "https://example.invalid/ghsa"
+          },
+          "Title": "Simulated title for CVE-0000-30002",
+          "Description": "Simulated: argument parsing issue (two fixed branches).",
+          "PrimaryURL": "https://example.invalid/advisories/CVE-0000-30002",
+          "References": [
+            "https://example.invalid/advisories/CVE-0000-30002",
+            "https://example.invalid/advisories/CVE-0000-30002/ref2"
+          ],
+          "FixedVersion": "1.2.6, 0.2.4",
+          "Severity": "LOW",
+          "SeveritySource": "nvd",
+          "CVSS": {
+            "nvd": {
+              "V3Score": 3.1
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

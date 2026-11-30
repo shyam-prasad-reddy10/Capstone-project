@@ -1,0 +1,1 @@
+{"SchemaVersion": 2, "ArtifactName": "fixture/broken:1.0-simulated", "Results": [ {"Target": "x", "Vulnerabilities": [ {"VulnerabilityID": "CVE-0000-1
